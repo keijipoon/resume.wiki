@@ -56,3 +56,6 @@ Study abroad as an exchange student
 ### Tokyo Gakugei University
 Degree NameBachelor's degreeField Of StudyTechnology and Education
 Dates attended or expected graduation2008 – 2012
+
+# Skills & Endorsements
+
