@@ -2,7 +2,7 @@ Welcome to the keijipoon wiki!
 
 # Experience
 
-## Data Scientist (In chatge of Visualization)
+## Data Scientist 
 
 Company Name:Teikoku Databank, Ltd.
 Dates EmployedApr 2018 – Present
